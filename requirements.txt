@@ -1,0 +1,12 @@
+gradio
+torch
+torchaudio
+transformers
+diffusers
+accelerate
+safetensors
+pydub
+soundfile
+demucs
+torchlibrosa
+numpy
